@@ -1,0 +1,9 @@
+make.fun bounty: "Fortune in One Breath" (slug u-carbon-forge-fortune-in-one-breath-c5dd8626, $2 USDC, free entry).
+
+Brief: write one sentence of fortune-cookie wisdom for a human living in 2026 — short enough to fit a paper slip. The judge asks: is it a real fortune for that reader, is it wise, is it memorable, does it speak to a life of screens, speed and uncertainty. Anything off-subject loses.
+
+Gate: the program must write /output/entry.txt as UTF-8 text of 1 to 80 characters, not only whitespace. The entry line is 73 characters.
+
+Entry line: "Speed is not progress; the life you want is waiting just past the screen."
+
+Entries close Tue 01 Dec 2026 18:25 +08 (2026-12-01T10:25:00Z). Final phase ends 2026-12-01T14:25:00Z; results follow after the judge heat (expected ~23 Dec 2026).
